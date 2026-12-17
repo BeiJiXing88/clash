@@ -35131,7 +35131,6 @@ DOMAIN-SUFFIX,zyxel.com
 DOMAIN-SUFFIX,zzcartoon.com
 DOMAIN-SUFFIX,zzcloud.me
 DOMAIN-SUFFIX,zzux.com
-# fix 2026/12/17 PikPak网盘
 DOMAIN-SUFFIX,pikpak.com
 DOMAIN-KEYWORD,pikpak
 DOMAIN-KEYWORD,amazon
