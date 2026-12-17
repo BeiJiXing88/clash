@@ -3,12 +3,12 @@
 # REPO: https://github.com/blackmatrix7/ios_rule_script
 # UPDATED: 2026-10-28 05:42:04
 # DOMAIN: 129
-# DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 34993
+# DOMAIN-KEYWORD: 37
+# DOMAIN-SUFFIX: 34994
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
-# TOTAL: 35278
+# TOTAL: 35280
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
 DOMAIN,agb9r0ad.qllfkl.com
